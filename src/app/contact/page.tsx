@@ -2,10 +2,8 @@
 
 export default function Contact() {
   return (
-   <div>
-    <h1>WELCOME LOBOS</h1>
-    <p>This is a p tag</p>
-    <h2>Git and Github</h2>
+   <div className="flex items-center justify-center h-screen bg-blue-100">
+    <h1 className="text-black font-bold text-5xl">BRANCH ONE</h1>
    </div>
   )
 }
