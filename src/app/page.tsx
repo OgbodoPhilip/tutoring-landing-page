@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="text-slate-900 bg-white min-h-screen relative text-sm md:text-bsse">
       <header className="flex justify-between gap-8 p-8 max-w-[1000px] mx-auto w-full">
-       <h1 className="text-2xl sm:text-3xl md:text-4xl">Kent Maths Tutoring</h1>
+       <h1 className="text-2xl sm:text-3xl md:text-4xl">Maths Tutoring</h1>
        <button className="card-button-secondary px-4 py-2 rounded-full whitespace-nowrap opacity-0 pointer-events-none">Book a Session</button>
        <div className="fixed top-8 right-8">
         <button className="card-button-secondary px-4 py-2 rounded-full whitespace-nowrap">Book a Session</button>
